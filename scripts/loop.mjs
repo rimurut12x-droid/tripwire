@@ -59,9 +59,17 @@ const hex = (n) => "0x" + n.toString(16);
 const pad = (v) => "0x" + BigInt(v).toString(16).padStart(64, "0");
 
 function send(url, key, to, sig, ...args) {
-  return execFileSync("cast", ["send", "--async", "--rpc-url", url, "--private-key", key, to, sig, ...args])
-    .toString()
-    .trim();
+  try {
+    return execFileSync("cast", ["send", "--async", "--rpc-url", url, "--private-key", key, to, sig, ...args], {
+      stdio: ["ignore", "pipe", "pipe"],
+    })
+      .toString()
+      .trim();
+  } catch (e) {
+    // rethrow without the command line, which contains the key
+    const msg = (e.stderr?.toString() ?? "").split(key).join("<key>").trim();
+    throw new Error(`cast send ${sig} on ${url} failed: ${msg}`);
+  }
 }
 
 async function receipt(url, hash) {

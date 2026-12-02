@@ -36,7 +36,9 @@ create() { # rpc contract value args...
 }
 
 echo "== reactive on Lasna"
-read RC RC_TX < <(create $LASNA_RPC src/TripwireReactive.sol:TripwireReactive $RC_FUND $LIMIT $WINDOW)
+if [ -z "${RC:-}" ]; then
+  read RC RC_TX < <(create $LASNA_RPC src/TripwireReactive.sol:TripwireReactive $RC_FUND $LIMIT $WINDOW)
+fi # set RC and RC_TX to reuse an already deployed reactive contract
 echo "TripwireReactive $RC ($RC_TX)"
 
 echo "== vaults"

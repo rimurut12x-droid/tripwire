@@ -1,0 +1,9 @@
+{
+  "reactive": { "chainId": 5318007, "address": "0x64A2b23b2128a0D437Be5326182e6b9aFDE7dCaE", "deployTx": "0xf07d5d155c23cd2c05d32b1a27e916cc175f6a1cba07fe2447458838f2602da5", "addVaultTxs": ["0x286a4bbe70011851875b4cc50e3722d397de091b73cfc299a4d2dbc2ab2235be", "0xc6c276acfd6f1a5b32ae464e9d72279fe5a7686af5824e2a85dd7d372ed8597c"] },
+  "vaults": [
+    { "name": "Base Sepolia", "chainId": 84532, "address": "0x64A2b23b2128a0D437Be5326182e6b9aFDE7dCaE", "deployTx": "0x923908875770440c150755b9bb9ae361802ebb48f5e9ba92bd468270413d1f2a", "proxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585", "rpc": "https://sepolia.base.org" },
+    { "name": "Unichain Sepolia", "chainId": 1301, "address": "0x64A2b23b2128a0D437Be5326182e6b9aFDE7dCaE", "deployTx": "0xe6693670d85908c5635e545b01f785c7ad557c8c6708ce2eb308fd451cc41548", "proxy": "0x775c9B990ADe401060B78D0e98684eEf8d2466C1", "rpc": "https://sepolia.unichain.org" }
+  ],
+  "owner": "0xd1aD6161207A528743a3B4734C2948f6BfCadFB9", "guardian": "0xd1aD6161207A528743a3B4734C2948f6BfCadFB9", "recovery": "0xd338dc6DA71A1ab423Ea87f10cFf772CE7FB37E2",
+  "limitWei": "50000000000000000", "windowSeconds": 3600
+}

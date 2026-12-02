@@ -1,0 +1,386 @@
+[
+  {
+    "at": "2026-12-02T14:16:37.856Z",
+    "kind": "panic",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "panicId": "0xfae4079c67442e867ea7757cc298b170f17e507ed0d9fb273e3ef48998a6b8b3",
+    "originTx": "0x7b2cd849fb4d5b5d4b14c2f9f23007acac6d201593b94b49773bbeecdad1dae8",
+    "reactiveTx": "0xedd17ac669848a5ded22f5010086ce7cac7a01dd0465ef380797e2f5532f562e",
+    "callbackTx": "0xd72dfdeb2faf3cdfd39e183f4f2e36c66ea54bdf92ede97c9922f61c292696b0",
+    "originBlockTs": 1796220993,
+    "reactiveBlockTs": 1796220993,
+    "destBlockTs": 1796220995,
+    "wallMs": {
+      "sendToOriginReceipt": 2157,
+      "originReceiptToDestVisible": 3064,
+      "sendToDestVisible": 5221
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:16:43.062Z",
+    "kind": "recovery",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "epoch": 1,
+    "originTx": "0x0a4470394312e6df17393e04f501520eb3b8998ed367ae3e20726328ed3a4d0e",
+    "reactiveTx": "0x46c9ae6e530ba5021592a87c21f768e611cd3c6ec2ee23115e7990d76bca5b41",
+    "callbackTx": "0x24da18d37eaf716c17a433b0aaf7e78d0e88fdd716dbeb23f687f6335ff1be3f",
+    "originBlockTs": 1796221001,
+    "reactiveBlockTs": 1796221000,
+    "destBlockTs": 1796221002,
+    "wallMs": {
+      "sendToOriginReceipt": 2497,
+      "originReceiptToDestVisible": 1281,
+      "sendToDestVisible": 3778
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:16:56.271Z",
+    "kind": "panic",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "panicId": "0x8e60a4c19b812fbadf981d1f1d2a9471c7c141dd99bf51c9c58378bd3d810160",
+    "originTx": "0xde784e03982e1b2330dd558f71469e0a5f727f37933c4279a0be991dcce5829e",
+    "reactiveTx": "0x22691fa5805def71e5578bb6b42f42939222b949910b1ef62e8f78abfbfd7a6e",
+    "callbackTx": "0x5a96fed3f9e2e8b7f6cc6048436cd422db356e680120fb922ca66f77c11cf055",
+    "originBlockTs": 1796221012,
+    "reactiveBlockTs": 1796221012,
+    "destBlockTs": 1796221014,
+    "wallMs": {
+      "sendToOriginReceipt": 2035,
+      "originReceiptToDestVisible": 2981,
+      "sendToDestVisible": 5016
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:17:02.201Z",
+    "kind": "recovery",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "epoch": 2,
+    "originTx": "0x43f787ae0f79b600ca24c057badc7ceec225e962edb9a097ea4c64cc76867f27",
+    "reactiveTx": "0x7d52ab8f575810c2b9cfdc43cf000f7ad34975fd23494efea53e93224656ac4c",
+    "callbackTx": "0x5456f11de576068cb0456b96a2f92ef3d5dd666398d49f5b9291441c4b994b5c",
+    "originBlockTs": 1796221020,
+    "reactiveBlockTs": 1796221019,
+    "destBlockTs": 1796221021,
+    "wallMs": {
+      "sendToOriginReceipt": 2551,
+      "originReceiptToDestVisible": 1735,
+      "sendToDestVisible": 4286
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:17:08.574Z",
+    "kind": "panic",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "panicId": "0xdab10d9eb0490894f5c3242ce401f8f65ae245c143017acdf728a89dd988db82",
+    "originTx": "0xfb83caf975e83fbd425b5e2cd941d31a6558591a8dd66410f8e88255f1e09bda",
+    "reactiveTx": "0x737f006c0d66585ab2982fc5c0e29443f3d08f1b71981916915149ce05c61152",
+    "callbackTx": "0xa3076b5ef8af38464877f2b64fd88005d2970a9cf30001cc4405ba3b7c55a00d",
+    "originBlockTs": 1796221026,
+    "reactiveBlockTs": 1796221026,
+    "destBlockTs": 1796221027,
+    "wallMs": {
+      "sendToOriginReceipt": 2738,
+      "originReceiptToDestVisible": 2229,
+      "sendToDestVisible": 4967
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:17:15.334Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 3,
+    "originTx": "0xc033a01bff72fdfa2f35593f3d4a14f79d688ff86bedf7ad71f4edbe9fceee85",
+    "reactiveTx": "0x6a2afb399887fc3ac3909b30e11db47bab961cef8a3f02c2d7a312a4c4c0caa5",
+    "callbackTx": "0x3f5e4698e45589f71d3f9026690cc58d52ce3c42ea98c3e1ee6e62349f3e6fbb",
+    "originBlockTs": 1796221031,
+    "reactiveBlockTs": 1796221030,
+    "destBlockTs": 1796221033,
+    "wallMs": {
+      "sendToOriginReceipt": 1980,
+      "originReceiptToDestVisible": 3331,
+      "sendToDestVisible": 5311
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:17:21.584Z",
+    "kind": "panic",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "panicId": "0xa461507596f08dc4a45836564e489569c28388d8e9c3ef38437ee5df1952948b",
+    "originTx": "0xdaa9edef393f1c317464c7f8ee93eb59f6106748e3687a1b8ce75c7aab8a8ddd",
+    "reactiveTx": "0x468940ad2e2316b191ea4385b18218e3e2756d57a7c285ab53dd2a00d7758432",
+    "callbackTx": "0xc3ac50e269c127451bc69a291fc4a962390582e5caaa7c0469204826c5075527",
+    "originBlockTs": 1796221037,
+    "reactiveBlockTs": 1796221036,
+    "destBlockTs": 1796221039,
+    "wallMs": {
+      "sendToOriginReceipt": 1843,
+      "originReceiptToDestVisible": 3036,
+      "sendToDestVisible": 4879
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:17:27.055Z",
+    "kind": "recovery",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "epoch": 4,
+    "originTx": "0x17ccfac0f73e003fd5b3af912ccad7be8d8e2d9bc7463e308fa841d208488c87",
+    "reactiveTx": "0xbb201b627998d509887dba0caf475f8423dca8c2927f9fdcbc89623d20ee7957",
+    "callbackTx": "0xff89c816df46d9eb29001ff8b43eeba777de0e175a25b569640c592db138b3de",
+    "originBlockTs": 1796221045,
+    "reactiveBlockTs": 1796221044,
+    "destBlockTs": 1796221045,
+    "wallMs": {
+      "sendToOriginReceipt": 2835,
+      "originReceiptToDestVisible": 1243,
+      "sendToDestVisible": 4078
+    },
+    "chainSeconds": 0
+  },
+  {
+    "at": "2026-12-02T14:17:32.661Z",
+    "kind": "panic",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "panicId": "0xed1450243b442ca4d7f7febeb4823db12a0dd72f5f4a12c4430c2bb51739ec25",
+    "originTx": "0xb6ddc9ff2a54e79bee74ffe86d10d9a8c71f7575f6af544f371eb59b2a16da94",
+    "reactiveTx": "0x65a66d3ec276b3c45a944a196141eb21652a105ac6fa5bd7d782a015a90d67dc",
+    "callbackTx": "0x20703733ba77e51be70280a8846801e9f6ad8240b91a00579e9acfa1b9bde9ca",
+    "originBlockTs": 1796221050,
+    "reactiveBlockTs": 1796221049,
+    "destBlockTs": 1796221051,
+    "wallMs": {
+      "sendToOriginReceipt": 2558,
+      "originReceiptToDestVisible": 1644,
+      "sendToDestVisible": 4202
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:17:40.667Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 5,
+    "originTx": "0x88f5df29c396ced34f557b1517e2d65bd6695a86c9499edba6e3a1d7fa6d6092",
+    "reactiveTx": "0xd698d617c09c62a9c17e9bdc95b4ad2d76b9031ff037684fd59340a7a51391ed",
+    "callbackTx": "0x87302b48861a96f9e358c26cdc9eb35315575eec4560aa51cc7c158ad62bf976",
+    "originBlockTs": 1796221055,
+    "reactiveBlockTs": 1796221055,
+    "destBlockTs": 1796221058,
+    "wallMs": {
+      "sendToOriginReceipt": 2006,
+      "originReceiptToDestVisible": 4469,
+      "sendToDestVisible": 6475
+    },
+    "chainSeconds": 3
+  },
+  {
+    "at": "2026-12-02T14:17:47.519Z",
+    "kind": "panic",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "panicId": "0x9c17a9e9cd6758cb9066b88f938ac5e6384be918f970fc587d9f685fa7763a47",
+    "originTx": "0xf20870e42226b15dc3fd55909024dad9768b14e5c0cec0cbc76e602bc288bcc0",
+    "reactiveTx": "0xa1770b18c91545544ce882c802e2778780cec22c432735df02dd9790234bd55c",
+    "callbackTx": "0x385e8e7700313b648fb10bd3f1c86309b72d338f3c153bd61c99c1ba45dd07aa",
+    "originBlockTs": 1796221063,
+    "reactiveBlockTs": 1796221062,
+    "destBlockTs": 1796221065,
+    "wallMs": {
+      "sendToOriginReceipt": 2000,
+      "originReceiptToDestVisible": 3467,
+      "sendToDestVisible": 5467
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:17:53.060Z",
+    "kind": "recovery",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "epoch": 6,
+    "originTx": "0x13627691471192a16fdc573e4e89075ec193eb7307f75fca3f972d11484512d9",
+    "reactiveTx": "0x94b0f42cbfb0b2c3e20cb141315353727173b49ee9b4d179fef99ad07afd9695",
+    "callbackTx": "0xf2c70eca7fbfdf1a2d5ba441c8963b363ec3c3ad7d22141450b19e93cf304da3",
+    "originBlockTs": 1796221071,
+    "reactiveBlockTs": 1796221070,
+    "destBlockTs": 1796221072,
+    "wallMs": {
+      "sendToOriginReceipt": 2441,
+      "originReceiptToDestVisible": 1709,
+      "sendToDestVisible": 4150
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:17:58.290Z",
+    "kind": "panic",
+    "route": "Unichain Sepolia -> Lasna -> Base Sepolia",
+    "panicId": "0xec742fd3fb9fe553a69c3668ff93b014974435fc456a40b421f677c8a5c5055c",
+    "originTx": "0x75e95f7dbed3520833de76cf382457fe29a46740898f894c842a814e202c9129",
+    "reactiveTx": "0xaeb7d003377f4f2ec791fedaaf4c56f8ceaead134df3dc0599aaea351f6d0f54",
+    "callbackTx": "0x3b8a8c495448a9921a0176ac589bb7636360a4e0f4c2a273506f625aab9ca698",
+    "originBlockTs": 1796221076,
+    "reactiveBlockTs": 1796221075,
+    "destBlockTs": 1796221077,
+    "wallMs": {
+      "sendToOriginReceipt": 2537,
+      "originReceiptToDestVisible": 1308,
+      "sendToDestVisible": 3845
+    },
+    "chainSeconds": 1
+  },
+  {
+    "at": "2026-12-02T14:18:05.480Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 7,
+    "originTx": "0x710d30ddc0b2ccef1c9a38a33bf921ecbf2b20e97d8e4e3107bba36208d95c76",
+    "reactiveTx": "0x96103d92db34c7fdaa631bca3eb4889c75e2f6dfe6264b4e6cdab7d7665550bf",
+    "callbackTx": "0x53258fafd315767a81a499b91c6572a9838402c0e212498bb116fe17263189f4",
+    "originBlockTs": 1796221081,
+    "reactiveBlockTs": 1796221080,
+    "destBlockTs": 1796221083,
+    "wallMs": {
+      "sendToOriginReceipt": 2537,
+      "originReceiptToDestVisible": 3349,
+      "sendToDestVisible": 5886
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:18:47.775Z",
+    "kind": "velocity",
+    "route": "Base Sepolia + Unichain Sepolia outflows -> Lasna -> both",
+    "panicId": "0x0fd41e7fe5b957a0e7a7de0b4f6cd3215e48693529d4729255a8318e6ae44bd2",
+    "originTxs": [
+      "0xc7dd50b777dbdbbcce4d67a55060a87aef8817ca078906c3416f1bdacaacb675",
+      "0x8c3322fc531e38102166aa4ba85e7e29cd764d754764ad47fbc2ba96f719700a"
+    ],
+    "reactiveTx": "0x3d04d0ed2fd2f28d489968c624b92080f53b747028106a7289f598b3f6318e01",
+    "callbackTxs": [
+      "0x7b4d42307e272b9e24359a674c0634632cd683f2dcc550e3a6471b5370c50849",
+      "0xfc9ac0fb81ec05b2eaaeb8985eca82931bd4e399705b8d0b514355c2c658fcc0"
+    ],
+    "originBlockTs": 1796221123,
+    "reactiveBlockTs": 1796221122,
+    "destBlockTs": [
+      1796221124,
+      1796221125
+    ],
+    "wallMs": {
+      "secondOutflowReceiptToBothFrozen": 3582,
+      "firstSendToBothFrozen": 7972
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:18:55.425Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 8,
+    "originTx": "0xa5ac1cdcd040e32fffbcfec5fdf8a2e152132a0f35de815b6be3113c4102d868",
+    "reactiveTx": "0x21a1e79cafd92aa3a3eb647bd5dd5888ab12c0a582004f464f554e5029460b48",
+    "callbackTx": "0x0fd7c1c7cbab0e22c92556814f51e92c855f300ac1dcc4deb95644660ed03df2",
+    "originBlockTs": 1796221130,
+    "reactiveBlockTs": 1796221129,
+    "destBlockTs": 1796221133,
+    "wallMs": {
+      "sendToOriginReceipt": 1928,
+      "originReceiptToDestVisible": 4143,
+      "sendToDestVisible": 6071
+    },
+    "chainSeconds": 3
+  },
+  {
+    "at": "2026-12-02T14:19:54.903Z",
+    "kind": "velocity",
+    "route": "Base Sepolia + Unichain Sepolia outflows -> Lasna -> both",
+    "panicId": "0xea195d5d6ecd77d209e8d6ee3c6738e5376207699ff270e9901d3c2ad0634d32",
+    "originTxs": [
+      "0xc2a2e6ec4f18c660883a968d767b01dbe8451216804b7d8d181c384e1c82a48b",
+      "0xfd670ba4baac709f0bf0c27b97faea227124caf8a27d34b319312c140e652b5b"
+    ],
+    "reactiveTx": "0x68dbd16d2664c03744c0a7baccd43962d926059509cb9d113d335001dce77684",
+    "callbackTxs": [
+      "0x7d8740b7c8146de2c1b32831c9fb37b5ce829549e0b58f52069cec05efff755c",
+      "0xa5b636f6c9582c99503d1fc9e2b713a4d0027239e9011c61905a25e6430e81ed"
+    ],
+    "originBlockTs": 1796221190,
+    "reactiveBlockTs": 1796221189,
+    "destBlockTs": [
+      1796221191,
+      1796221192
+    ],
+    "wallMs": {
+      "secondOutflowReceiptToBothFrozen": 3859,
+      "firstSendToBothFrozen": 9343
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:20:01.213Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 9,
+    "originTx": "0x74ffbc751c629e615c95a493f6f52acdb19ec6f0777f808b6fcaef4130b7a13f",
+    "reactiveTx": "0x087490f259bed7db3a82b888c2fe8948b5e19c6e597fc2dc7148c8317f9a5c1a",
+    "callbackTx": "0xdcec12a21c39b548daac699ced133994acb90a893c2f556e0a62ff4ead55b6ec",
+    "originBlockTs": 1796221197,
+    "reactiveBlockTs": 1796221196,
+    "destBlockTs": 1796221199,
+    "wallMs": {
+      "sendToOriginReceipt": 1994,
+      "originReceiptToDestVisible": 2971,
+      "sendToDestVisible": 4965
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:20:12.196Z",
+    "kind": "velocity",
+    "route": "Base Sepolia + Unichain Sepolia outflows -> Lasna -> both",
+    "panicId": "0xd57c114a662af3922e194543bd3568932f9dd23c24e3ceeaae57a6abf1a89d56",
+    "originTxs": [
+      "0x7dfb937e1020ca467b470da9c21032283c4fb4c3b20ab54abe41d17d1db815ca",
+      "0x1677794b10a5ee4f6d97621adf6d5f9f125f05034e69e6149d09af3dbab0747d"
+    ],
+    "reactiveTx": "0x7754403749a5cfc948746de25b840b8335db1c5682d6fa02f6889bee0c473301",
+    "callbackTxs": [
+      "0xacb891bbff82637c28c4d489023027b305ce9555d9093c247f7683cb5324284a",
+      "0x0b74ed4e50b082a134a8ea7c0536116b56fc8bd6403c3ab7e6d2f45f970d3424"
+    ],
+    "originBlockTs": 1796221207,
+    "reactiveBlockTs": 1796221206,
+    "destBlockTs": [
+      1796221208,
+      1796221209
+    ],
+    "wallMs": {
+      "secondOutflowReceiptToBothFrozen": 4163,
+      "firstSendToBothFrozen": 8606
+    },
+    "chainSeconds": 2
+  },
+  {
+    "at": "2026-12-02T14:20:19.678Z",
+    "kind": "recovery",
+    "route": "Base Sepolia -> Lasna -> Unichain Sepolia",
+    "epoch": 10,
+    "originTx": "0x07021fc1f33556fe534954c61d221d3fba795b7d7843508be5d47332fc43007f",
+    "reactiveTx": "0x5cb3486b0925dee9c1d6095acf9b451264f09b94ab78c96c1ecabeb5380ddd9f",
+    "callbackTx": "0xeafc500d24efd4d0e97417a57dcaa1882bac681d3241ca94912ad3e367057a5d",
+    "originBlockTs": 1796221215,
+    "reactiveBlockTs": 1796221214,
+    "destBlockTs": 1796221217,
+    "wallMs": {
+      "sendToOriginReceipt": 2659,
+      "originReceiptToDestVisible": 3456,
+      "sendToDestVisible": 6115
+    },
+    "chainSeconds": 2
+  }
+]
