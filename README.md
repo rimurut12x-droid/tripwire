@@ -4,6 +4,8 @@
 
 Built for the Reactive Omni Buildathon, track **Every Second Counts**.
 
+**Demo video (55 s):** https://youtu.be/tTxRaZ3Hbj8
+
 ## The problem
 
 Your key leaks. The drainer script sweeps chain after chain. You can freeze or move funds on one chain, but by the time you have switched RPCs, found gas and signed again on the next chain, it is already empty. Today every chain is its own island, and the attacker only needs to be faster than you on one of them.
